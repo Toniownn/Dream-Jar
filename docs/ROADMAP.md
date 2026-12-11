@@ -1,6 +1,6 @@
 # Dream Jar Roadmap
 
-**Current position:** Phase 0: Setup & decisions. Next task: **0.2 Put the project under git**.
+**Current position:** Phase 0: Setup & decisions. Next task: **0.4 Rename the display name to "Dream Jar"**.
 
 How to use this file: tasks are about 30–90 minutes each. Tick `[x]` when the task is done *and* `flutter analyze` is clean.
 A phase is finished when its "Done when" check passes.
@@ -12,8 +12,8 @@ A phase is finished when its "Done when" check passes.
 **You'll learn:** project anatomy (`pubspec.yaml`, `android/`, `ios/`, `lib/`), packages, lints, git basics, hot reload vs hot restart.
 
 - [x] 0.1 Decide stack: Riverpod + go_router, Drift, backend later, Android 7 / iOS 13
-- [ ] 0.2 Put the project under git: `git init`, look at `.gitignore`, first commit
-- [ ] 0.3 Tour the project: what each top-level folder does; run the counter app, try hot reload vs hot restart
+- [x] 0.2 Put the project under git: `git init`, look at `.gitignore`, first commit
+- [x] 0.3 Tour the project: what each top-level folder does; run the counter app, try hot reload vs hot restart
 - [ ] 0.4 Rename the display name to "Dream Jar" (Android label, iOS display name, web title)
 - [ ] 0.5 Set the minimum OS versions: Android `minSdk = 24`, iOS 13 (Podfile + Xcode deployment target)
 - [ ] 0.6 Add packages: `flutter_riverpod`, `go_router`, `drift`, `drift_flutter`, `intl`; dev: `build_runner`, `drift_dev`
@@ -183,6 +183,8 @@ A phase is finished when its "Done when" check passes.
 | Date | What I learned | What I struggled with |
 |---|---|---|
 | 2026-12-11 | Widgets are LEGO bricks; atomic design sorts them into atoms → molecules → organisms → templates → pages; why a shared "ruler" (tokens) matters | Nothing yet. Remember to explain things simply |
+| 2026-12-11 | Git = save points: init, add, commit; split work into separate commits | Didn't answer the `.gitignore` question yet. Revisit |
+| 2026-12-11 | Project anatomy (lib, test, pubspec, platform folders); hot reload keeps state, hot restart resets it | Skipped the "why" of changing an initializer under hot reload, and the `.gitignore` question again. Revisit both |
 
 ## Parking lot
 - App/package id is still `com.example.flutter_proj`. Choose the real id before the first store build.
